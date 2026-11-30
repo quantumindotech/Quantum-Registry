@@ -165,6 +165,24 @@ Do not commit private keys, seed phrases, credentials, access tokens, personal d
 
 Report suspected vulnerabilities privately to the repository maintainers rather than publishing exploitable details in an issue. A dedicated security policy and contact route should be added before the project is promoted as accepting formal security reports.
 
+## Issue intake and work tracking
+
+Use the repository's structured [Issue templates](https://github.com/quantumindotech/Quantum-Registry/issues/new/choose) to submit actionable work:
+
+- **Bug report** — reproducible defects.
+- **Research proposal** — research questions, hypotheses, methods, and evidence plans.
+- **Feature request** — proposed capabilities with acceptance criteria.
+- **Architecture review** — bounded review of design, interfaces, or technical decisions.
+- **Integration proposal** — assessment of a possible relationship with another project, service, node, or institution.
+
+For open-ended questions and brainstorming that are not yet actionable work, use [Discussions](https://github.com/quantumindotech/Quantum-Registry/discussions).
+
+Substantive Issues should establish the context through **5W1H + 2S**: What, Why, Where, When, Who, How, Scope, and Severity. Severity describes impact; it does not determine scheduling priority by itself.
+
+Submitting an Issue does not constitute approval, implementation, or proof of an integration. Cross-project work requires explicit scope, review by the relevant domain owners, appropriate governance authorization, and validation. Keep unrelated project domains separate unless a documented integration is approved.
+
+Do not publish credentials, private keys, seed phrases, personal data, or restricted evidence. Do not disclose exploitable vulnerability details in public Issues.
+
 ## Contributing
 
 Contributions should preserve the project's scope boundaries and evidence discipline.
