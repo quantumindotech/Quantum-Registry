@@ -110,7 +110,7 @@ The current documented schema design covers the following areas:
 | Versioning | Independent schema and contract version identifiers |
 | Automation | A proposed source-to-registration evidence workflow |
 
-The detailed v0.3 design is documented in this README at present. As the specification matures, it should be separated into versioned documents under a dedicated documentation structure, with changes reviewed and linked from this entry point.
+The detailed v0.3 design is preserved as a [versioned schema design document](docs/quantumregistry-v0.3-schema.md). Future revisions should retain explicit version history and be linked from this entry point.
 
 ## Proposed evidence workflow
 
