@@ -1,0 +1,93 @@
+name: "Integration proposal"
+description: "Assess a proposed connection between Q-Reg and another project, service, node, or institution."
+title: "[INTEGRATION] "
+body:
+  - type: markdown
+    attributes:
+      value: "Related projects are not automatically integrated. Submission records a proposal only; it does not establish data exchange, dependency, authority, or operational integration."
+  - type: input
+    id: owner
+    attributes:
+      label: Proposing / owning domain
+    validations:
+      required: true
+  - type: input
+    id: counterpart
+    attributes:
+      label: Proposed counterpart
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What relationship or integration is proposed?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should the domains connect?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Systems, interfaces, and data boundaries
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: Proposed timeframe or trigger
+      description: "Planning information only; not a delivery commitment."
+  - type: textarea
+    id: who
+    attributes:
+      label: Stakeholders and approval authorities
+      description: "Identify owners of both domains and who must authorize the connection."
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: Proposed integration method
+      description: "Describe interfaces, adapters, data flow, authentication, failure handling, and rollback where known."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope, exclusions, and independence
+      description: "State what remains separate and whether the proposal is informational, one-way, bidirectional, operational, or undetermined."
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Potential impact if mishandled
+      options: ["S1 - Critical", "S2 - High", "S3 - Medium", "S4 - Low", "Not assessed"]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Compatibility and evidence
+      description: "Provide specifications, data classifications, interface contracts, security analysis, tests, and references. Mark unknowns explicitly."
+  - type: textarea
+    id: gates
+    attributes:
+      label: Required approval and validation gates
+      description: "Identify technical review, domain-owner approval, governance approval, security/privacy review, testing, and rollback requirements."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Boundary safeguards
+      options:
+        - label: I understand this proposal does not establish an active integration.
+          required: true
+        - label: I identified both domain owners or stated that ownership is unconfirmed.
+          required: true
+        - label: I have not included secrets, credentials, or restricted evidence.
+          required: true
