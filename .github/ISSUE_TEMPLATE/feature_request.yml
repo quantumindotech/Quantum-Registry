@@ -1,0 +1,80 @@
+name: "Feature request"
+description: "Propose a capability or improvement with a defined problem and acceptance criteria."
+title: "[FEATURE] "
+body:
+  - type: markdown
+    attributes:
+      value: "A feature request is a proposal, not authorization to implement. Scope, feasibility, priority, and approval are determined through review."
+  - type: input
+    id: domain
+    attributes:
+      label: Owning project / domain
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What capability is requested?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it needed?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where should it belong?
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When is it needed?
+      description: "Planning information only; not a delivery commitment."
+  - type: textarea
+    id: who
+    attributes:
+      label: Intended users and stakeholders
+  - type: textarea
+    id: how
+    attributes:
+      label: Proposed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: "List observable conditions that demonstrate the feature works as intended."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and non-goals
+      description: "State what is included, excluded, and any cross-domain dependency requiring separate approval."
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impact if not addressed
+      options: ["S1 - Critical", "S2 - High", "S3 - Medium", "S4 - Low", "Not assessed"]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence and references
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: This proposal describes a problem and measurable outcome.
+          required: true
+        - label: I understand implementation requires review and authorization.
+          required: true
