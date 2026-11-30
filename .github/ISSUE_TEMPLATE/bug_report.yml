@@ -1,0 +1,84 @@
+name: "Bug report"
+description: "Report a reproducible defect in Q-Reg or its documented implementation."
+title: "[BUG] "
+body:
+  - type: markdown
+    attributes:
+      value: "For security vulnerabilities, do not publish exploit details, credentials, keys, or sensitive evidence in a public Issue."
+  - type: input
+    id: domain
+    attributes:
+      label: Project / domain
+      description: "Identify the owning repository, project, module, and version. Do not combine unrelated branches."
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where does it occur?
+      description: "File path, module, environment, network, or exact location."
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When was it observed?
+  - type: textarea
+    id: who
+    attributes:
+      label: Who is affected or involved?
+      description: "Use roles or teams; do not publish unnecessary personal data."
+  - type: textarea
+    id: how
+    attributes:
+      label: How can it be reproduced?
+      description: "Provide numbered steps, inputs, and observed output."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected versus actual behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Initial severity
+      description: "Severity measures impact, not scheduling priority."
+      options: ["S1 - Critical", "S2 - High", "S3 - Medium", "S4 - Low", "Not assessed"]
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and boundaries
+      description: "State what is affected, what is excluded, and whether another domain is actually dependent."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and references
+      description: "Attach safe logs, screenshots, test output, or links. Redact secrets."
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I checked for an existing report.
+          required: true
+        - label: I have not included credentials, private keys, seed phrases, or confidential information.
+          required: true
