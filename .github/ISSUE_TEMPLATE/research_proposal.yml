@@ -1,0 +1,87 @@
+name: "Research proposal"
+description: "Register a research question, investigation, hypothesis, or evidence-based study."
+title: "[RESEARCH] "
+body:
+  - type: markdown
+    attributes:
+      value: "A research Issue records an investigation. A hypothesis is not a finding; a finding is not an approved design or implementation."
+  - type: input
+    id: domain
+    attributes:
+      label: Owning project / domain
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is the research question?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is this research needed?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is the research situated?
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: Research period or trigger
+  - type: textarea
+    id: who
+    attributes:
+      label: Proposer and relevant reviewers
+      description: "Identify roles. Approval authority must be confirmed separately."
+  - type: textarea
+    id: how
+    attributes:
+      label: Method and research plan
+      description: "Describe methods, comparison criteria, experiments, data sources, and validation."
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis and assumptions
+      description: "Separate testable hypotheses from established facts."
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope, exclusions, and dependencies
+      description: "Define boundaries. Do not presume cross-project integration."
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Potential impact (initial severity)
+      options: ["S1 - Critical", "S2 - High", "S3 - Medium", "S4 - Low", "Not assessed"]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources and evidence plan
+      description: "Cite papers, standards, datasets, repositories, and planned evidence. Distinguish primary sources from commentary."
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Expected outputs
+      description: "For example: research note, comparison matrix, prototype, recommendation, or documented no-go conclusion."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Research discipline
+      options:
+        - label: I separated facts, assumptions, hypotheses, and open questions.
+          required: true
+        - label: I identified the owning domain and its boundaries.
+          required: true
