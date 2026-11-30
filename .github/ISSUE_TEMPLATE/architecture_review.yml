@@ -1,0 +1,86 @@
+name: "Architecture review"
+description: "Request a bounded review of architecture, interfaces, data models, or technical decisions."
+title: "[ARCH] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use this template for a defined architecture decision. An unapproved proposal must not be presented as the current architecture."
+  - type: input
+    id: domain
+    attributes:
+      label: Owning project / domain
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What architecture question needs review?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is a review required?
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Affected components and boundaries
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: Review trigger or target date
+  - type: textarea
+    id: who
+    attributes:
+      label: Proposer and required reviewers
+      description: "Identify technical and governance roles; approval authority must be explicit."
+  - type: textarea
+    id: how
+    attributes:
+      label: Proposed approach and alternatives
+      description: "Include diagrams or links where useful. Compare alternatives when practical."
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints and quality attributes
+      description: "Consider security, privacy, performance, reliability, interoperability, maintainability, and cost."
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope, non-goals, and dependencies
+      description: "Distinguish existing integrations from proposed relationships."
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Potential impact
+      options: ["S1 - Critical", "S2 - High", "S3 - Medium", "S4 - Low", "Not assessed"]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and related decisions
+  - type: textarea
+    id: decision
+    attributes:
+      label: Decision requested
+      description: "State what reviewers are being asked to decide. Record the final decision and rationale after review."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Review discipline
+      options:
+        - label: I identified authoritative documents that may be affected.
+          required: true
+        - label: I have not represented a proposed design as approved or deployed.
+          required: true
